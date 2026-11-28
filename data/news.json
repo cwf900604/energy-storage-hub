@@ -1,7 +1,52 @@
 {
-  "updated": "2026-11-27T17:55:53.998506+00:00",
-  "count": 1750,
+  "updated": "2026-11-28T16:41:51.590422+00:00",
+  "count": 1755,
   "items": [
+    {
+      "id": "921ab9d72bbb",
+      "title": "First Look: Why the Fanttik X9 Ultra Is Staying in My EV’s Frunk This Winter",
+      "url": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
+      "published": "2026-11-28T15:37:52+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Keeping tires properly inflated is one of the easiest ways to protect EV range, and it&#8217;s something I learned the hard way a few years ago. Back when I was driving a 2018 Nissan LEAF with a somewhat degraded battery, a portable Fanttik compressor saved a tight road trip by ... [continued] The p…"
+    },
+    {
+      "id": "8135c6614e41",
+      "title": "Integrating agrivoltaics with batteries for rural energy and food security in West Africa",
+      "url": "https://www.pv-magazine.com/2026/11/28/integrating-agrivoltaics-with-batteries-for-rural-energy-and-food-security-in-west-africa/",
+      "published": "2026-11-28T10:58:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Agrivoltaics offers a sustainable solution to competing land-use demands by integrating solar energy generation and agriculture, enhancing food security, water efficiency and rural livelihoods. Combined with battery energy storage, it can strengthen energy reliability, economic viability and climate…"
+    },
+    {
+      "id": "128bb6233fb8",
+      "title": "Romanian solar and storage: What gets financed and built?",
+      "url": "https://www.pv-magazine.com/2026/11/28/romanian-solar-and-storage-what-gets-financed-and-built/",
+      "published": "2026-11-28T09:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Romania’s growing solar and storage market offers significant investment opportunities, but ready-to-build status alone does not guarantee bankability. Investors must assess grid connection conditions, outstanding development obligations and revenue assumptions to determine which projects can secure…"
+    },
+    {
+      "id": "361a86d95a98",
+      "title": "Chinese inverter maker bundles DC-coupled storage for commercial sites",
+      "url": "https://www.pv-magazine.com/2026/11/28/chinese-inverter-maker-bundles-dc-coupled-storage-for-commercial-sites/",
+      "published": "2026-11-28T08:50:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "GoodWe now links up to four liquid-cooled 261 kWh battery cabinets to a hybrid inverter and static transfer switch in a DC-coupled system that gives commercial and industrial (C&#38;I) sites just over 1 MWh of storage. The post Chinese inverter maker bundles DC-coupled storage for commercial sites a…"
+    },
+    {
+      "id": "f25372d4ce03",
+      "title": "GRIDSERVE Secures £420 Million Financing to Strengthen Leadership Position in EV Charging & Support Next Phase of Growth",
+      "url": "https://cleantechnica.com/2026/11/27/gridserve-secures-420-million-financing-to-strengthen-leadership-position-in-ev-charging-support-next-phase-of-growth/",
+      "published": "2026-11-27T21:30:41+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Major refinancing package strengthens GRIDSERVE’s long-term funding position and financial resilience New financing structure provides dedicated capital for continued investment and network expansion Deal reflects significant financial progress, with GRIDSERVE reporting positive EBITDA for the first…"
+    },
     {
       "id": "ae38949a9595",
       "title": "Greenhushing, PV prices, battery prices and the shifting bottleneck",
