@@ -1,7 +1,124 @@
 {
-  "updated": "2026-11-30T20:56:58.996174+00:00",
-  "count": 1767,
+  "updated": "2026-12-02T05:32:09.955732+00:00",
+  "count": 1780,
   "items": [
+    {
+      "id": "309a33257a2f",
+      "title": "GM Plays The Bee Card To Boost New LMR EV Battery",
+      "url": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment/",
+      "published": "2026-12-02T05:17:03+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "GM pitches leafcutter bees and habitat restoration as part of a marketing plan for its new LMR EV battery, to be introduced in model year 2028. The post GM Plays The Bee Card To Boost New LMR EV Battery appeared first on CleanTechnica."
+    },
+    {
+      "id": "5dce144869f5",
+      "title": "Australia’s CIS Tender 9 backs 6.5GWh of BESS in seven solar-plus-storage hybrids",
+      "url": "https://www.energy-storage.news/australias-cis-tender-9-backs-6-5gwh-of-bess-in-seven-solar-plus-storage-hybrids/",
+      "published": "2026-12-02T04:14:38+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Seven solar-plus-storage projects with a combined 6.5GWh of battery capacity have been successful in Tender 9 of Australia's Capacity Investment Scheme (CIS)."
+    },
+    {
+      "id": "b062b57f3ab9",
+      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
+      "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
+      "published": "2026-12-01T18:30:34+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "&nbsp;Eleven states have already exceeded annual storage deployment records, according to the trade group&rsquo;s latest report. A separate market outlook hints at higher pricing in 2027, however."
+    },
+    {
+      "id": "8c81fc559807",
+      "title": "HSBC buys ib vogt’s Australian business with 4 GW pipeline",
+      "url": "https://www.pv-magazine.com/2026/12/01/hsbc-buys-ib-vogts-australian-business-with-4-gw-pipeline/",
+      "published": "2026-12-01T15:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "HSBC Asset Management is acquiring German developer ib vogt’s Australian business, gaining a 4 GW pipeline of solar, battery energy storage system (BESS) and hybrid projects across New South Wales, Victoria and Tasmania. The post HSBC buys ib vogt’s Australian business with 4 GW pipeline appeared fi…"
+    },
+    {
+      "id": "3d9d20f41c20",
+      "title": "RE+ 2026 takeaways: Industry resilience, community buy-in, and growth of non-lithium BESS",
+      "url": "https://www.energy-storage.news/re-2026-takeaways-industry-resilience-community-buy-in-and-growth-of-non-lithium-bess/",
+      "published": "2026-12-01T13:56:13+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "RE+ 2026, North America’s largest renewable energy conference and expo, took place on 16-19 November in Las Vegas, Nevada, US, offering unique insights into the current renewables and energy storage market. Among multiple deals, product announcements, and conference education sessions from some of t…"
+    },
+    {
+      "id": "de7f2dfa21e3",
+      "title": "Op-Ed: How the US DOE is Laying the Groundwork for Southeast Asia’s Massive Undersea Grid",
+      "url": "https://cleantechnica.com/2026/12/01/op-ed-how-the-us-doe-is-laying-the-groundwork-for-southeast-asias-massive-undersea-grid/",
+      "published": "2026-12-01T12:28:10+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "WHEN American energy wonks talk about grid transmission, the conversation almost immediately defaults to our own domestic hurdles: regional transmission organizations arguing over cost allocation, interstate rights-of-way stuck in court, and interconnection queues filled with wind and solar projects…"
+    },
+    {
+      "id": "5bb81999af24",
+      "title": "Grenergy, Copenhagen Infrastructure Partners advance GWh-scale solar-plus-storage developments in Latin America",
+      "url": "https://www.energy-storage.news/grenergy-copenhagen-infrastructure-partners-advance-gwh-scale-solar-plus-storage-developments-in-latin-america/",
+      "published": "2026-12-01T11:03:53+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "CIP has closed financing on a gigawatt-hour-scale solar-plus-storage project in Mexico, while Grenergy has launched a hybrid solar development platform in Peru."
+    },
+    {
+      "id": "846fc55620de",
+      "title": "Huawei BESS gets TÜV SÜD’s first L4 grid-forming certification and passes 80-hour sub-array fire test",
+      "url": "https://www.energy-storage.news/huawei-bess-tuv-sud-l4-grid-forming-certification-fire-test/",
+      "published": "2026-12-01T10:00:59+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Huawei has received what it says is the world's first L4 grid-forming certification from testing and certification company TÜV SÜD."
+    },
+    {
+      "id": "fec8001d20ac",
+      "title": "Study shows how storage supports remote solar-diesel sites",
+      "url": "https://www.pv-magazine.com/2026/12/01/study-shows-how-storage-supports-remote-solar-diesel-sites/",
+      "published": "2026-12-01T10:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Remote sites that pair solar with their diesel generators often must switch off much of that solar. A year-long study of one such site shows how battery storage helps these sites burn less fuel and run fewer generators. The post Study shows how storage supports remote solar-diesel sites appeared fir…"
+    },
+    {
+      "id": "57cc6887e7c7",
+      "title": "EU Batteries Regulation’s Article 14 turns BESS health data into a contracting issue",
+      "url": "https://www.energy-storage.news/eu-batteries-regulations-article-14-turns-bess-health-data-into-a-contracting-issue/",
+      "published": "2026-12-01T09:43:50+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The EU Batteries Regulation gives battery energy storage owners and anyone acting for them the right to read state-of-health data."
+    },
+    {
+      "id": "c08029488ac9",
+      "title": "Japan: Orix, Hexa push forward LTDA capacity market-contracted BESS projects",
+      "url": "https://www.energy-storage.news/japan-orix-hexa-push-forward-ltda-capacity-market-contracted-bess-projects/",
+      "published": "2026-12-01T03:58:20+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Grid-scale battery storage projects that won capacity market auctions for low-carbon resources in Japan are taking shape."
+    },
+    {
+      "id": "1d609cd65b82",
+      "title": "Australian Energy Market Operator says 10.4GWh of battery energy storage would close Snowy 2.0 reliability gaps",
+      "url": "https://www.energy-storage.news/australian-energy-market-operator-says-10-4gwh-of-battery-energy-storage-would-close-snowy-2-0-reliability-gaps/",
+      "published": "2026-12-01T02:48:31+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "AEMO has brought forward forecast reliability gaps in NSW and Victoria by a year, to winter 2029, after Snowy 2.0 has been delayed."
+    },
+    {
+      "id": "beabde6b87e6",
+      "title": "Fluence to retrofit 408MWh AC-coupled BESS at Victoria’s Glenrowan solar PV plant in Australia",
+      "url": "https://www.energy-storage.news/fluence-to-retrofit-408mwh-ac-coupled-bess-at-victorias-glenrowan-solar-pv-plant-in-australia/",
+      "published": "2026-12-01T00:11:58+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Fluence will supply a 408MWh battery energy storage system (BESS) to be retrofitted to an operating solar PV plant in Victoria, Australia."
+    },
     {
       "id": "f8a50755c8b5",
       "title": "Amazon and Walmart Could Save $335 Million Switching Hydrogen Forklifts to Batteries",
