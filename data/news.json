@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-02T05:32:09.955732+00:00",
-  "count": 1780,
+  "updated": "2026-12-03T09:56:43.761716+00:00",
+  "count": 1791,
   "items": [
+    {
+      "id": "f8ed492efa19",
+      "title": "DNV: BESS industry evolution makes technical due diligence ‘more important than ever’",
+      "url": "https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/",
+      "published": "2026-12-03T09:52:00+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard."
+    },
+    {
+      "id": "8d373eb84672",
+      "title": "Brazil’s first battery capacity auction awards 2.17 GW at 53.58% discount",
+      "url": "https://www.pv-magazine.com/2026/12/03/brazils-first-battery-capacity-auction-awards-2-17-gw-at-53-58-discount/",
+      "published": "2026-12-03T09:46:01+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Brazil’s first capacity reserve auction for battery energy storage systems (BESS) awarded 2.17 GW of power availability across 69 projects, at an average fixed revenue of BRL 817,036 ($146,150)/MW per year, while a second auction open to imported systems is scheduled for Dec. 4. The post Brazil’s fi…"
+    },
+    {
+      "id": "863d3da8e65e",
+      "title": "Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex",
+      "url": "https://www.pv-magazine.com/2026/12/03/peru-inaugurates-94-2-mw-solar-plant-at-403-5-mw-hybrid-complex/",
+      "published": "2026-12-03T08:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Orygen has commissioned the 94.22 MW Wayra Solar plant in Peru’s Ica region, completing a 403.52 MW wind and solar complex, with plans to add a 40 MW battery energy storage system (BESS). The post Peru inaugurates 94.2 MW solar plant at 403.5 MW hybrid complex appeared first on pv magazine Global."
+    },
+    {
+      "id": "e5633d671188",
+      "title": "Burden of proof",
+      "url": "https://www.pv-magazine.com/2026/12/03/burden-of-proof/",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "A ‘Made in USA’ label indicates where a product was manufactured but not who owns the factory, whose technology it licenses, or where the materials were sourced. For battery energy storage systems (BESS) claiming US federal tax credits in 2026 and beyond, those details, not the label, can determine …"
+    },
+    {
+      "id": "00db0baf900b",
+      "title": "VIDEO: Choosing and negotiating with your BESS optimiser",
+      "url": "https://www.energy-storage.news/video-choosing-and-negotiating-with-your-bess-optimiser/",
+      "published": "2026-12-03T07:48:51+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Energy-Storage.news proudly presents our sponsored webinar with Clean Horizon, 'Choosing and Negotiating with your BESS Optimiser'."
+    },
+    {
+      "id": "8e197fe21469",
+      "title": "Origin switches on Allegro’s 800kWh, 8-hour microemulsion flow battery at Australia’s Eraring precinct",
+      "url": "https://www.energy-storage.news/origin-allegro-flow-battery-eraring/",
+      "published": "2026-12-02T23:12:44+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Allegro Energy's 800kWh microemulsion flow battery starts operation at Origin's Eraring site in NSW, discharging for up to 8 hours."
+    },
+    {
+      "id": "161d318d2590",
+      "title": "OCI Energy: US policy uncertainty ‘equally painful’ as interconnection delays",
+      "url": "https://www.energy-storage.news/oci-energy-us-policy-uncertainty-equally-painful-as-interconnection-delays/",
+      "published": "2026-12-02T13:53:37+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Regulatory uncertainty from federal measures is proving just as damaging to the US solar and storage sector as interconnection delays, according to Sabah Bayatli, president of OCI Energy."
+    },
+    {
+      "id": "dc2739c0161a",
+      "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
+      "url": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off/",
+      "published": "2026-12-02T11:56:52+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) permitting-reform legislation has cleared another major hurdle and will become law with a presidential signature."
+    },
+    {
+      "id": "02c93cb3a1e7",
+      "title": "Italy’s low BESS floor and toll levels mean merchant will be popular long-term play",
+      "url": "https://www.energy-storage.news/italy-low-bess-floor-toll-levels-mean-merchant-popular-long-term-play/",
+      "published": "2026-12-02T11:39:38+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The offtake structures for BESS in Italy offer some of the lowest prices in Europe, meaning most investors are likely to go for a more merchant strategy, operators said."
+    },
+    {
+      "id": "dbeed0a63fa6",
+      "title": "‘No compromise on safety’: Saft to supply 40MWh BESS for Europe’s Spaceport in French Guiana",
+      "url": "https://www.energy-storage.news/no-compromise-on-safety-saft-to-supply-40mwh-bess-for-europes-spaceport-in-french-guiana/",
+      "published": "2026-12-02T09:21:29+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "TotalEnergies subsidiary Saft will supply an 18MW/40MWh battery energy storage system (BESS) for the Guiana Space Centre, Europe's Spaceport in Kourou, French Guiana."
+    },
+    {
+      "id": "6b511f2e6117",
+      "title": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
+      "url": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/",
+      "published": "2026-12-02T09:20:11+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "BloombergNEF (BNEF) has, for only the second time since 2010, recorded an annual increase in average lithium-ion (Li-ion) battery pack prices."
+    },
     {
       "id": "309a33257a2f",
       "title": "GM Plays The Bee Card To Boost New LMR EV Battery",
