@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-04T16:42:34.952469+00:00",
-  "count": 1806,
+  "updated": "2026-12-05T16:53:21.761904+00:00",
+  "count": 1811,
   "items": [
+    {
+      "id": "a6c5af73a11c",
+      "title": "‘Standalone PV is pretty much dead in Germany’",
+      "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+      "published": "2026-12-05T10:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery storage, financial discipline and diversified business model…"
+    },
+    {
+      "id": "d9aeba93babb",
+      "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+      "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+      "published": "2026-12-05T09:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes. The post Fraunhofer ISE says 2 GW of batteries could curb Ger…"
+    },
+    {
+      "id": "d1c3788ff85b",
+      "title": "Emerging solar markets are being built from the rooftop down",
+      "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+      "published": "2026-12-05T07:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "In its latest column for pv magazine, Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid infrastructure, energy storage, access to affordable financin…"
+    },
+    {
+      "id": "3759eb25973a",
+      "title": "New platform to predict prices and optimize BESS systems",
+      "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+      "published": "2026-12-05T06:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS systems and hybrid installations that combine storage and ren…"
+    },
+    {
+      "id": "4b53e7f8ccfb",
+      "title": "Catching Dendrites in the Act: EPR-on-a-Chip Opens a New Window into Batteries",
+      "url": "https://cleantechnica.com/2026/12/04/catching-dendrites-in-the-act-epr-on-a-chip-opens-a-new-window-into-batteries/",
+      "published": "2026-12-05T00:02:00+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Miniaturised EPR-on-a-Chip (EPRoC) sensors can detect substances with accuracies down to the nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a role in graphite-free, so-called anode-less batteries and impairs their perfor…"
+    },
     {
       "id": "72fda8657313",
       "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
