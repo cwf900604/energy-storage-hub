@@ -1,7 +1,88 @@
 {
-  "updated": "2026-12-06T16:53:10.799271+00:00",
-  "count": 1811,
+  "updated": "2026-12-07T21:31:35.026893+00:00",
+  "count": 1820,
   "items": [
+    {
+      "id": "85193e0b44eb",
+      "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
+      "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar/",
+      "published": "2026-12-07T12:57:58+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state."
+    },
+    {
+      "id": "40cefe1c7173",
+      "title": "China imposes stricter grid connection deadlines for renewables",
+      "url": "https://www.pv-magazine.com/2026/12/07/china-imposes-stricter-grid-connection-deadlines-for-renewables/",
+      "published": "2026-12-07T12:54:02+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "China has introduced stricter grid access regulations for renewable energy and energy storage projects, establishing mandatory connection deadlines and stronger enforcement mechanisms. The rules, effective Jan. 1, 2027, also require grid operators to finance connection infrastructure and ensure nond…"
+    },
+    {
+      "id": "1fdd08de5185",
+      "title": "Brazil’s storage auctions secure 3 GW of capacity, confirm competitiveness of local content",
+      "url": "https://www.pv-magazine.com/2026/12/07/brazils-storage-auctions-secure-3-gw-of-capacity-confirm-competitiveness-of-local-content/",
+      "published": "2026-12-07T12:42:46+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Brazil’s first two battery storage auctions secured 3 GW of power capacity at prices around 67% below those of thermal power plants contracted in March. Systems with local content accounted for 72.5% of the contracted capacity, highlighting the competitiveness of domestic manufacturing supported by …"
+    },
+    {
+      "id": "fb5166f45dd4",
+      "title": "Panama plans 100 MW renewable energy auction with mandatory storage",
+      "url": "https://www.pv-magazine.com/2026/12/07/panama-plans-100-mw-renewable-energy-auction-with-mandatory-storage/",
+      "published": "2026-12-07T10:03:04+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Panama’s National Energy Secretariat has instructed state-owned grid operator ETESA to prepare an auction for renewable energy projects paired with four- to six-hour battery energy storage systems (BESS), with supply scheduled to begin in January 2031. The post Panama plans 100 MW renewable energy a…"
+    },
+    {
+      "id": "15f5398e3e1b",
+      "title": "Solar, storage, electrification can cut European household energy bills by up to 76%",
+      "url": "https://www.pv-magazine.com/2026/12/07/solar-storage-electrification-can-cut-european-household-energy-bills-by-up-to-76/",
+      "published": "2026-12-07T09:41:56+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Analysis based on households in Berlin, Germany and Malmö, Sweden finds pairing rooftop solar and storage with heat pumps and electric vehicles could lead to annual energy cost savings in excess of €5,100 ($5,536). The post Solar, storage, electrification can cut European household energy bills by u…"
+    },
+    {
+      "id": "3ece1af0feaf",
+      "title": "LG Energy Solution partly resumes battery production after cyberattack",
+      "url": "https://www.pv-magazine.com/2026/12/07/lg-energy-solution-partly-resumes-battery-production-after-cyberattack/",
+      "published": "2026-12-07T09:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "LG Energy Solution has restored production at seven of its 15 global facilities after taking them offline in response to a cyberattack detected on Dec. 6. The post LG Energy Solution partly resumes battery production after cyberattack appeared first on pv magazine Global."
+    },
+    {
+      "id": "b4ec78fd07c7",
+      "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
+      "url": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/",
+      "published": "2026-12-07T08:29:02+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack."
+    },
+    {
+      "id": "dbcdc9b84132",
+      "title": "Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
+      "url": "https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia/",
+      "published": "2026-12-07T06:54:50+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia."
+    },
+    {
+      "id": "c7a278be8b3c",
+      "title": "Australia Slightly Ahead of Worldwide Rate in EV Adoption",
+      "url": "https://cleantechnica.com/2026/12/06/australia-slightly-ahead-of-worldwide-rate-in-ev-adoption/",
+      "published": "2026-12-06T20:20:29+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "In November 2026, a total of 105,971 new vehicles were sold in Australia, including all drivetrains (even hydrogen &#8230; which had a total of zero). Of these, 26,303 were full battery electric (24.8% of the market). That was a year-on-year increase of 189.7%. They are currently in third place behi…"
+    },
     {
       "id": "a6c5af73a11c",
       "title": "‘Standalone PV is pretty much dead in Germany’",
