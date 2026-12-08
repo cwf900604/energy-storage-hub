@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-07T21:31:35.026893+00:00",
-  "count": 1820,
+  "updated": "2026-12-08T20:06:33.070740+00:00",
+  "count": 1832,
   "items": [
+    {
+      "id": "db1db7506ba3",
+      "title": "TXU Energy taps Enphase for battery-based retail choice plan",
+      "url": "https://www.utilitydive.com/news/txu-energy-taps-enphase-for-battery-based-retail-choice-plan/876714/",
+      "published": "2026-12-08T17:57:28+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "The pilot-scale partnership could expand to other retail choice states, the companies said last week. Enphase&rsquo;s CEO sees a durable VPP opportunity."
+    },
+    {
+      "id": "ae8ba7dbe3ed",
+      "title": "Sonnen USA CEO: German insolvency ‘quite tragic’ but US business is ‘stronger than ever’",
+      "url": "https://www.energy-storage.news/sonnen-usa-ceo-german-insolvency-quite-tragic-but-us-business-is-stronger-than-ever/",
+      "published": "2026-12-08T14:54:14+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Blake Richetta, chairman and CEO of sonnen Inc. USA, describes the insolvency filing by sonnen GmbH in Germany as \"quite tragic\" but insists the company's US operations remain completely independent of the restructuring and are performing well."
+    },
+    {
+      "id": "e8fe44df7deb",
+      "title": "Maine launches first competitive energy storage solicitation for 360MW of BESS",
+      "url": "https://www.energy-storage.news/maine-launches-first-competitive-energy-storage-solicitation-for-360mw-of-bess/",
+      "published": "2026-12-08T14:44:32+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Maine Department of Energy Resources (DOER) has launched its first competitive solicitation for battery energy storage system (BESS) projects in the US state."
+    },
+    {
+      "id": "60d0fd3af9f2",
+      "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
+      "url": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage/",
+      "published": "2026-12-08T13:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia. The post Colombia&#8217;s 8SOL plans 512 MW agrivoltaic project with battery storage appeared first on pv magazine Global."
+    },
+    {
+      "id": "c6d1b7cd543c",
+      "title": "Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants",
+      "url": "https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants/",
+      "published": "2026-12-08T12:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Algerian state-owned utility Sonelgaz has launched a tender for 300 MW of battery storage at three existing solar plants in El Oued, M’Ghaïer and Biskra, Algeria. The post Algeria&#8217;s Sonelgaz tenders for 300 MW of battery storage at solar plants appeared first on pv magazine Global."
+    },
+    {
+      "id": "fdda7f3dd3d4",
+      "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
+      "url": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
+      "published": "2026-12-08T11:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power. The post Chile to combine solar, batteries, green hydrogen for …"
+    },
+    {
+      "id": "3b61a97bf031",
+      "title": "Brazil’s government awards 3GW of battery storage power in first-ever auctions",
+      "url": "https://www.energy-storage.news/brazils-government-awards-3gw-of-battery-storage-power-in-first-ever-auctions/",
+      "published": "2026-12-08T11:13:18+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Brazil’s long-awaited first competitive solicitations for battery storage resources have awarded contracts for 2,997MW of grid-connected output across 93 projects."
+    },
+    {
+      "id": "28237936133b",
+      "title": "Australia’s rooftop solar installations hit record 3.47 GW through November",
+      "url": "https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november/",
+      "published": "2026-12-08T10:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April. The post Australia&#8217;s rooftop solar installations hit record 3.47 GW through …"
+    },
+    {
+      "id": "05c0bd6509ef",
+      "title": "What it takes to build bankable solar-plus-storage projects in Europe",
+      "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe/",
+      "published": "2026-12-08T10:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and increasingly demanding financing requirements are shaping th…"
+    },
+    {
+      "id": "dec0fa9fc945",
+      "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
+      "url": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
+      "published": "2026-12-08T10:14:35+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Finland-headquartered Merus Power announced its biggest project deal to date and raised its 2026 revenue guidance last week."
+    },
+    {
+      "id": "fab7d7373261",
+      "title": "UK regulator makes ‘Final Decision’ to fund 16 LDES projects, paving way for 137GWh of new capacity",
+      "url": "https://www.energy-storage.news/uk-regulator-makes-final-decision-to-fund-16-ldes-projects-paving-way-for-137gwh-of-new-capacity/",
+      "published": "2026-12-08T10:07:11+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "UK energy regulator Ofgem has confirmed its Final Decision to award 16 long-duration energy storage (LDES) projects with long-term cap-and-floor support."
+    },
+    {
+      "id": "d6e43c1863c0",
+      "title": "The rise of sodium-ion for BESS applications: technology, market and bankability outlook",
+      "url": "https://www.energy-storage.news/the-rise-of-sodium-ion-for-bess-applications-technology-market-and-bankability-outlook/",
+      "published": "2026-12-08T07:29:48+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Sodium-ion is considered the next-most commercially-ready battery chemistry, but there are still gaps to close, writes market analyst Charlotte Gisbourne of PV Tech Research."
+    },
     {
       "id": "85193e0b44eb",
       "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
