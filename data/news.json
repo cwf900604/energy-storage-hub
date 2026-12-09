@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-08T20:06:33.070740+00:00",
-  "count": 1832,
+  "updated": "2026-12-09T23:11:45.586325+00:00",
+  "count": 1844,
   "items": [
+    {
+      "id": "92e1ffd86684",
+      "title": "Massachusetts municipal VPP adds another battery option",
+      "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
+      "published": "2026-12-09T15:59:39+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer."
+    },
+    {
+      "id": "6e963e9b5c30",
+      "title": "Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
+      "url": "https://www.energy-storage.news/monsson-on-romania-and-cee-bess-market-development-supplier-dynamics-and-building-in-house-capabilities/",
+      "published": "2026-12-09T15:29:08+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Romanian grid-scale market has emerged as one of Europe’s busiest in the past few years, but what are the views and strategy of one of its early-movers?"
+    },
+    {
+      "id": "e443334d095f",
+      "title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
+      "url": "https://www.energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition/",
+      "published": "2026-12-09T14:58:11+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US."
+    },
+    {
+      "id": "6c9913d60ad4",
+      "title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
+      "url": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project/",
+      "published": "2026-12-09T14:55:54+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US."
+    },
+    {
+      "id": "1496626332ce",
+      "title": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary’s challenges take toll",
+      "url": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+      "published": "2026-12-09T14:54:45+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Solar cell and module manufacturer Canadian Solar has reported a 31% year-on-year decline in solar module sales in Q3 2026 and highlighted a liquidity crunch in its project subsidiary, Recurrent Energy."
+    },
+    {
+      "id": "93cbe03d4dfd",
+      "title": "A Year After 43 Hydrogen Buses Were Withdrawn, Wrightbus Lists a Different Battery Supplier",
+      "url": "https://cleantechnica.com/2026/12/09/wrightbus-hydrogen-buses-battery-supplier/",
+      "published": "2026-12-09T14:07:06+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "A year after the Crawley withdrawal, Wrightbus lists a different battery supplier. The evidence exposes long-term fleet support risks. The post A Year After 43 Hydrogen Buses Were Withdrawn, Wrightbus Lists a Different Battery Supplier appeared first on CleanTechnica."
+    },
+    {
+      "id": "fa8a94346586",
+      "title": "Work underway on 262 MW solar-plus-storage project in Romania",
+      "url": "https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania/",
+      "published": "2026-12-09T11:57:39+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania. The post Work underway on 262 MW solar-plus-storage project in Romania appeared first on pv magazine Global."
+    },
+    {
+      "id": "61729d29e120",
+      "title": "Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing",
+      "url": "https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing/",
+      "published": "2026-12-09T11:30:37+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum storage capacity of 178.8 kWh, and offer a depth of discharge of …"
+    },
+    {
+      "id": "3945208fc012",
+      "title": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul",
+      "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul/",
+      "published": "2026-12-09T10:41:33+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process."
+    },
+    {
+      "id": "79342a80b2c1",
+      "title": "Indonesia’s state electricity company signs wind-plus-battery PPAs with developer Vena Energy",
+      "url": "https://www.energy-storage.news/indonesias-state-electricity-company-signs-wind-plus-battery-ppas-with-developer-vena-energy/",
+      "published": "2026-12-09T08:54:40+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Indonesia’s national electric utility, PT Perusahaan Listrik Negara (PLN), has signed power purchase agreements (PPAs) to support hybrid wind power and battery storage."
+    },
+    {
+      "id": "dece0193208b",
+      "title": "Maybe GM Is Right About Those Manganese-Rich EV Batteries After All",
+      "url": "https://cleantechnica.com/2026/12/08/ev-batteries-lmr-research-argonne-oak-ridge-us/",
+      "published": "2026-12-09T01:39:39+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Lithium Manganese-Rich (LMR) EV batteries get a thumbs-up from a new study conducted by researchers from two Department of Energy laboratories and academic partners. The post Maybe GM Is Right About Those Manganese-Rich EV Batteries After All appeared first on CleanTechnica."
+    },
+    {
+      "id": "f74892cee100",
+      "title": "REPORT: U.S. Solar Capacity Surpasses 300 GW as Solar & Storage Drive 76% of 2026 Grid Capacity Additions",
+      "url": "https://cleantechnica.com/2026/12/08/report-u-s-solar-capacity-surpasses-300-gw-as-solar-storage-drive-76-of-2026-grid-capacity-additions/",
+      "published": "2026-12-09T00:30:01+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Recently passed bipartisan permitting reform will reduce development delays, put downward pressure on electricity prices and accelerate deployment WASHINGTON, D.C. — The United States surpassed 300 gigawatts direct current (GWdc) of cumulative solar capacity in Q3 2026, marking a major milestone for…"
+    },
     {
       "id": "db1db7506ba3",
       "title": "TXU Energy taps Enphase for battery-based retail choice plan",
