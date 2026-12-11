@@ -1,7 +1,142 @@
 {
-  "updated": "2026-12-09T23:11:45.586325+00:00",
-  "count": 1844,
+  "updated": "2026-12-11T01:15:41.448267+00:00",
+  "count": 1859,
   "items": [
+    {
+      "id": "d3ba37d034af",
+      "title": "Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court",
+      "url": "https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/",
+      "published": "2026-12-10T23:28:15+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of Appeals for the D.C. Circuit challenging the Federal Energy Regulatory Commission’s approval of the Southwest Power Pool’s grid proposal that favors costly, polluting fossil fuels over renewable …"
+    },
+    {
+      "id": "57a51b044db2",
+      "title": "Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027",
+      "url": "https://www.pv-magazine.com/2026/12/10/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/",
+      "published": "2026-12-10T16:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive two-thirds of new US power demand. The post Rystad forecasts 159 GW of new battery storage…"
+    },
+    {
+      "id": "8f366ca3d453",
+      "title": "Electric Barges Need More Than Chargers. Rotterdam and China Are Building the Battery Business.",
+      "url": "https://cleantechnica.com/2026/12/10/electric-barges-battery-logistics-rotterdam-china/",
+      "published": "2026-12-10T15:39:56+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "A company can build a business around electric barges without owning a single vessel. It can own the batteries, decide when and where to charge them, move them between terminals and sell propulsion energy to the companies moving cargo. That business is taking shape in Rotterdam and China. At the ...…"
+    },
+    {
+      "id": "8b19f0c074e3",
+      "title": "Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project",
+      "url": "https://www.pv-magazine.com/2026/12/10/masdar-secures-0-02485-kwh-tariff-for-dubai-solar-plus-storage-project/",
+      "published": "2026-12-10T15:21:52+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The seventh phase of the Mohammed bin Rashid Al Maktoum Solar Park will combine 3.2 GW of solar capacity with a 1.6 GW battery energy storage system. The post Masdar secures $0.02485/kWh tariff for Dubai solar-plus-storage project appeared first on pv magazine Global."
+    },
+    {
+      "id": "f8dde636ef2a",
+      "title": "Otero County approves up to US$468 million in bonds for two NextEra BESS projects in New Mexico",
+      "url": "https://www.energy-storage.news/otero-county-approves-up-to-us468-million-in-bonds-for-two-nextera-bess-projects-in-new-mexico/",
+      "published": "2026-12-10T13:32:52+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Otero County Commission has approved industrial revenue bonds worth up to US$468 million to support construction of two energy storage projects south of Alamogordo, New Mexico, US, both developed by NextEra Energy."
+    },
+    {
+      "id": "31a60f7337cc",
+      "title": "Australia’s Edify Energy wins 3.8 GWh across state tenders",
+      "url": "https://www.pv-magazine.com/2026/12/10/australias-edify-energy-wins-3-8-gwh-across-state-tenders/",
+      "published": "2026-12-10T13:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Australian renewable energy developer Edify Energy has secured four long-term energy service agreements in New South Wales, covering 540 MW of solar and battery projects with 3,785 MWh of storage capacity. The post Australia&#8217;s Edify Energy wins 3.8 GWh across state tenders appeared first on pv…"
+    },
+    {
+      "id": "81630ba95ac9",
+      "title": "Chile receives 11 bids in 2.6 TWh annual electricity tender",
+      "url": "https://www.pv-magazine.com/2026/12/10/chile-receives-11-bids-in-2-6-twh-annual-electricity-tender-2/",
+      "published": "2026-12-10T11:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Chile's 2026/01 electricity supply tender seeks 2,625 GWh per year for regulated customers under 15-year contracts starting in 2029 and 2030, with battery storage eligible to back supply obligations. The post Chile receives 11 bids in 2.6 TWh annual electricity tender appeared first on pv magazine G…"
+    },
+    {
+      "id": "e160ef27d3cb",
+      "title": "EU targets solar inverters in push to cut high-risk dependencies",
+      "url": "https://www.pv-magazine.com/2026/12/10/eu-targets-solar-inverters-in-push-to-cut-high-risk-dependencies/",
+      "published": "2026-12-10T11:35:37+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The European Commission has named inverters as one of two supply chains needing faster action under its new DiversifyEU package, citing dependency of 80% for solar inverters and 60% for battery storage inverters. The post EU targets solar inverters in push to cut high-risk dependencies appeared firs…"
+    },
+    {
+      "id": "b35253ca8044",
+      "title": "Utility PPC Group brings Greece’s first 4-hour duration large-scale BESS online",
+      "url": "https://www.energy-storage.news/utility-ppc-group-brings-greeces-first-4-hour-duration-large-scale-bess-online/",
+      "published": "2026-12-10T11:08:38+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Greece’s largest electric utility company has brought the southern European country’s first 4-hour duration large-scale battery energy storage system (BESS) into operation."
+    },
+    {
+      "id": "8ba107cd131b",
+      "title": "German study puts co-located battery revenues within 4% of standalone",
+      "url": "https://www.pv-magazine.com/2026/12/10/german-study-puts-co-located-battery-revenues-within-4-of-standalone/",
+      "published": "2026-12-10T10:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "German energy marketer Suena Energy found that co-located solar-plus-storage projects generated revenues just 3.9% below those of standalone batteries in the 12 months to June 2026, with real-time generation data helping improve returns. The post German study puts co-located battery revenues within …"
+    },
+    {
+      "id": "5adef312831b",
+      "title": "Kyon starts building 200MWh battery in Germany; Alight building 60MWh in Finland",
+      "url": "https://www.energy-storage.news/kyon-starts-building-200mwh-battery-in-germany-alight-building-60mwh-in-finland/",
+      "published": "2026-12-10T10:13:24+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "IPPs Kyon Energy and Alight have launched construction on large-scale BESS projects in Germany and Finland."
+    },
+    {
+      "id": "1815d8dcf05e",
+      "title": "AMEA Power closes financing for Egypt’s first standalone battery storage projects",
+      "url": "https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/",
+      "published": "2026-12-10T10:08:33+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first."
+    },
+    {
+      "id": "5ade2e7b8ac1",
+      "title": "Nicaragua targets 100 MW of battery storage capacity by June 2027",
+      "url": "https://www.pv-magazine.com/2026/12/10/nicaragua-targets-100-mw-of-battery-storage-capacity-by-june-2027/",
+      "published": "2026-12-10T09:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Nicaragua plans to install 100 MW of battery energy storage systems (BESS) by June 2027, with six-and-a-half-hour discharge duration, as the government also targets nearly 400 MW of installed solar capacity by 2027-28. The post Nicaragua targets 100 MW of battery storage capacity by June 2027 appear…"
+    },
+    {
+      "id": "a24dca2f4006",
+      "title": "Global energy storage cost reductions slow sharply in 2026 as lithium-ion prices rise: BNEF",
+      "url": "https://www.energy-storage.news/global-energy-storage-cost-reductions-slow-sharply-in-2026-as-lithium-ion-prices-rise-bnef/",
+      "published": "2026-12-10T06:03:27+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Global average prices for turnkey battery energy storage systems (BESS) fell by just 9% year-on-year in 2026."
+    },
+    {
+      "id": "a2f31600a65b",
+      "title": "New South Wales picks 7.1GW renewables, 12.3GWh long-duration storage in Australian state’s ‘record-breaking’ tenders",
+      "url": "https://www.energy-storage.news/new-south-wales-picks-7-1gw-renewables-12-3gwh-long-duration-storage-in-australian-states-record-breaking-tenders/",
+      "published": "2026-12-10T03:49:02+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "New South Wales selected record volumes of wind and solar PV alongside 12.3GWh of long-duration energy storage for support in its most recent tenders."
+    },
     {
       "id": "92e1ffd86684",
       "title": "Massachusetts municipal VPP adds another battery option",
