@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-12T23:49:07.498160+00:00",
-  "count": 1873,
+  "updated": "2026-12-13T23:34:52.315559+00:00",
+  "count": 1874,
   "items": [
+    {
+      "id": "b1557e2ba2cf",
+      "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+      "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
+      "published": "2026-12-13T12:06:25+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releas…"
+    },
     {
       "id": "91b95a53bffe",
       "title": "Solid-State Sulfide EV Batteries Are Getting The Last Laugh",
