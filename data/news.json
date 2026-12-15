@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-13T23:34:52.315559+00:00",
-  "count": 1874,
+  "updated": "2026-12-15T04:41:09.624466+00:00",
+  "count": 1884,
   "items": [
+    {
+      "id": "d846adb82788",
+      "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
+      "url": "https://www.energy-storage.news/energy-vault-aemo-connection-approval-1gwh-stoney-creek-bess-nsw-australia/",
+      "published": "2026-12-15T04:34:57+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Energy Vault has secured grid connection approval for its 125MW/1,000MWh Stoney Creek BESS in New South Wales (NSW), Australia."
+    },
+    {
+      "id": "97c4b3eed794",
+      "title": "Australia’s NEM BESS fleet earns AU$35.38 million in November as capture climbs to 50%",
+      "url": "https://www.energy-storage.news/australia-nem-bess-revenue-november-2026-nempulse/",
+      "published": "2026-12-15T04:27:33+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Australia's grid-scale BESS fleet earned an estimated AU$35.38 million (US$23.05 million) in the NEM in November 2026."
+    },
+    {
+      "id": "4ad7cb367524",
+      "title": "Australia trims Cheaper Home Batteries Program subsidies for residential energy storage by AU$3.2 billion",
+      "url": "https://www.energy-storage.news/australia-trims-cheaper-home-batteries-program-by-au3-2-billion-in-myefo/",
+      "published": "2026-12-15T04:23:58+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Australian government will cut AU$3.2 billion (US$2.08 billion) from its Cheaper Home Batteries Program, capping eligible system sizes and closing the scheme a year early."
+    },
+    {
+      "id": "fc5cb62f6674",
+      "title": "7 Solar Facts Every New Policymaker Needs to Know",
+      "url": "https://cleantechnica.com/2026/12/14/7-solar-facts-every-new-policymaker-needs-to-know/",
+      "published": "2026-12-15T02:14:04+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "The 2026 midterm elections brought a wave of new state and federal lawmakers who campaigned specifically on addressing the rising cost of electricity. The candidates who championed solar and storage now have an opportunity to use America’s fastest, most affordable, most popular energy source to do p…"
+    },
+    {
+      "id": "7619857d15b1",
+      "title": "EU–UK TCA Rules of Origin: Europe Cannot Build a Battery Industry While Weakening the Rules Designed to Support It",
+      "url": "https://cleantechnica.com/2026/12/14/eu-uk-tca-rules-of-origin-europe-cannot-build-a-battery-industry-while-weakening-the-rules-designed-to-support-it/",
+      "published": "2026-12-15T00:40:15+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "A joint letter from T&#38;E, European Metals, and Cefic calls for no further delays to the EU–UK TCA rules of origin for EVs and batteries. Europe&#8217;s battery materials producers committed substantial capital to European production capacity, responding to the EU&#8217;s ambition to build a resil…"
+    },
+    {
+      "id": "17c071ef133e",
+      "title": "US government opens tariff probes into imported batteries, energy storage systems",
+      "url": "https://www.pv-magazine.com/2026/12/14/us-government-opens-tariff-probes-into-imported-batteries-energy-storage-systems/",
+      "published": "2026-12-14T12:10:03+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The Section 232 investigation has significant powers, and it open for public comment until early January 2027. The post US government opens tariff probes into imported batteries, energy storage systems appeared first on pv magazine Global."
+    },
+    {
+      "id": "547704690e7f",
+      "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
+      "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports/",
+      "published": "2026-12-14T12:00:12+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The US Department of Commerce has been conducting a national security investigation into battery imports for over a month and now seeks public comment."
+    },
+    {
+      "id": "253f136958b5",
+      "title": "Greenko begins construction of 1.6 GW pumped storage project in India",
+      "url": "https://www.pv-magazine.com/2026/12/14/greenko-begins-construction-of-its-1-6-gw-pumped-storage-project-in-karnataka/",
+      "published": "2026-12-14T11:59:29+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The 1.6 GW closed-loop pumped storage project, integrated with 1,000 MW of solar and 400 MW of wind power capacity, is targeted for commissioning in 2028. The post Greenko begins construction of 1.6 GW pumped storage project in India appeared first on pv magazine Global."
+    },
+    {
+      "id": "ebb76abfa76d",
+      "title": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+      "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+      "published": "2026-12-14T11:51:06+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future."
+    },
+    {
+      "id": "df389d0c626b",
+      "title": "VIDEO: The next generation of BESS, from integrated storage solutions to grid-forming capabilities",
+      "url": "https://www.energy-storage.news/video-the-next-generation-of-bess-from-integrated-storage-solutions-to-grid-forming-capabilities/",
+      "published": "2026-12-14T09:01:31+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Energy-Storage.news proudly presents our sponsored webinar with Trina Storage, 'The next generation of BESS: From integrated storage solutions to grid-forming capabilities.'"
+    },
     {
       "id": "b1557e2ba2cf",
       "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
