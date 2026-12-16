@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-16T03:32:41.730370+00:00",
-  "count": 1891,
+  "updated": "2026-12-16T18:43:36.929528+00:00",
+  "count": 1902,
   "items": [
+    {
+      "id": "2bb32e4db728",
+      "title": "California to tax new solar and batteries",
+      "url": "https://www.pv-magazine.com/2026/12/16/california-to-tax-new-solar-and-batteries/",
+      "published": "2026-12-16T16:37:12+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "A decades-old property tax exclusion for new solar and battery installations is scheduled to end on Jan. 1, 2027, after renewal legislation stalled in the state Assembly. Clean energy advocates, solar manufacturers, and Congressman-elect Scott Wiener warn the shift will add hundreds of dollars to an…"
+    },
+    {
+      "id": "60cc6363f2f7",
+      "title": "Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots)",
+      "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
+      "published": "2026-12-16T16:36:19+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "AI-enabled robots are building solar farms faster than ever before, signaling that the US solar industry will continue to outpace other energy resources for new capacity additions to the nation's grid. The post Instant Solar Farms Are Coming For Your Fossil Fuels (Just Add Robots) appeared first on …"
+    },
+    {
+      "id": "fa423bc4fc0f",
+      "title": "Philippines nears halfway mark of 10 GW fast-track power program",
+      "url": "https://www.pv-magazine.com/2026/12/16/philippines-nears-halfway-mark-of-10-gw-fast-track-power-program/",
+      "published": "2026-12-16T15:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The government of the Philippines says 62 generation and storage projects totaling 4.24 GW have reached commercial operation under its Task Force 200 program, with renewables accounting for 3.53 GW. The post Philippines nears halfway mark of 10 GW fast-track power program appeared first on pv magazi…"
+    },
+    {
+      "id": "f5e7ee31c90c",
+      "title": "Key Barriers to the Electrification of European Ports & Airports",
+      "url": "https://cleantechnica.com/2026/12/16/key-barriers-to-the-electrification-of-european-ports-airports/",
+      "published": "2026-12-16T14:36:10+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "More than 80% of the ports and airports interviewed named grid availability as the biggest obstacle to electrification. A trend is under way: greater electrification of Europe’s ports and airports. But there are challenges. Our study looks at the main barriers to this electrification. To do so, we c…"
+    },
+    {
+      "id": "8ebfc5e83239",
+      "title": "Tesla’s solid-state transformer got everybody’s attention; how does it compare to other SSTs?",
+      "url": "https://www.energy-storage.news/teslas-solid-state-transformer-got-everybodys-attention-how-does-it-compare-to-other-ssts/",
+      "published": "2026-12-16T13:02:05+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "What exactly is Tesla's recent solid-state transformer (SST) product, and how does it compare to those announced by other companies?"
+    },
+    {
+      "id": "6dc93f5ea05a",
+      "title": "US ROUNDUP: DOE HECO loan, FPL inaugurates 800MWh BESS, Base Power’s US$500 million Walmart commitment",
+      "url": "https://www.energy-storage.news/us-roundup-doe-heco-loan-fpl-inaugurates-800mwh-bess-base-powers-us500-million-walmart-commitment/",
+      "published": "2026-12-16T12:49:24+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "This edition of news in brief spans the US energy storage market from large-scale to residential, but the common theme is perhaps utility participation."
+    },
+    {
+      "id": "9a9a45723682",
+      "title": "India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage",
+      "url": "https://www.pv-magazine.com/2026/12/16/seci-tenders-1-5-gw-of-pumped-storage-and-1-2-gw-of-solar-plus-storage-in-india/",
+      "published": "2026-12-16T12:31:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "India's Solar Energy Corp. (SECI) has launched two tenders for 12 GWh of pumped storage and 4.8 GWh of battery storage, including a 1.2 GW solar-plus-storage project in the high-altitude Himalayan region. The post India tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage appeared first…"
+    },
+    {
+      "id": "d9ab92a401eb",
+      "title": "Moldova fast tracks grid connections for solar-plus-storage projects",
+      "url": "https://www.pv-magazine.com/2026/12/16/moldova-fast-tracks-grid-connections-for-solar-plus-storage-projects/",
+      "published": "2026-12-16T11:23:58+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Moldova is allowing grid connections for renewable energy installations paired with battery storage to be accelerated until the end of the year. The measure is not extended to solar installations without storage. The post Moldova fast tracks grid connections for solar-plus-storage projects appeared …"
+    },
+    {
+      "id": "791cc322cb04",
+      "title": "Qair, Decade, BattMan progress BESS towards construction in Poland, France and Denmark",
+      "url": "https://www.energy-storage.news/qair-decade-battman-progress-bess-construction-poland-france-denmark/",
+      "published": "2026-12-16T08:49:44+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "IPPs Qair, Decade Energy, BattMan Energy and European Energy have progressed projects towards construction with supply deals, investment decisions and financings, spanning three countries and 1.75GWh of combined capacity."
+    },
+    {
+      "id": "e8b85b4acda5",
+      "title": "Energy storage and smart grids take centre stage in India’s renewables shift",
+      "url": "https://www.energy-storage.news/energy-storage-and-smart-grids-take-centre-stage-in-indias-renewables-shift/",
+      "published": "2026-12-16T08:45:00+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "India’s electricity system is undergoing a fundamental transformation as the penetration of distributed renewable energy resources grows."
+    },
+    {
+      "id": "a38c601fc8cf",
+      "title": "Owner-operators complete c.600MWh of BESS projects in Belgium, Netherlands, Estonia and Latvia",
+      "url": "https://www.energy-storage.news/owner-operators-complete-c-600mwh-of-bess-projects-in-belgium-netherlands-estonia-and-latvia/",
+      "published": "2026-12-16T07:49:46+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "TotalEnergies and Saft commission BESS in Belgium, NOP Agrowind and Alfen have done so in the Netherlands, alongside project completion news from Estonia and Latvia."
+    },
     {
       "id": "e283d231c8bc",
       "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
