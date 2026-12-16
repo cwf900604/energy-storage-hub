@@ -1,7 +1,70 @@
 {
-  "updated": "2026-12-15T04:41:09.624466+00:00",
-  "count": 1884,
+  "updated": "2026-12-16T03:32:41.730370+00:00",
+  "count": 1891,
   "items": [
+    {
+      "id": "e283d231c8bc",
+      "title": "Energy storage up, prices down in Q3: WoodMac/ACP",
+      "url": "https://www.utilitydive.com/news/energy-storage-up-prices-down-in-q3-woodmacacp/885952/",
+      "published": "2026-12-15T19:19:27+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "Average pricing for utility-scale energy storage systems fell from $938/kW in Q3 2025 to $857/kW in Q3 2026, a year-over-year decline of 9%. But it&rsquo;s unclear whether the pattern will hold for much longer."
+    },
+    {
+      "id": "f427e79c82e2",
+      "title": "What a hydrogen storage project taught us about community engagement: Kit Carson CEO",
+      "url": "https://www.utilitydive.com/news/what-a-hydrogen-storage-project-taught-us-about-community-engagement-kit-c/875508/",
+      "published": "2026-12-15T17:32:10+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "Utilities have a responsibility to not only address specific questions but to understand the concerns behind them, writes&nbsp;Kit Carson Electric Cooperative CEO&nbsp;Luis A. Reyes Jr. A technically accurate presentation can still fall short."
+    },
+    {
+      "id": "09e721269659",
+      "title": "Africa to add over 1.5 GW of batteries in 2026",
+      "url": "https://www.pv-magazine.com/2026/12/15/africa-to-add-over-1-5-gw-of-batteries-in-2026/",
+      "published": "2026-12-15T15:48:56+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Rystad Energy expects Africa to add more than 1.5 GW of battery storage in 2026, led by mining demand in the Democratic Republic of Congo and solar-plus-storage projects in Egypt, as deployment expands into new markets across the continent. The post Africa to add over 1.5 GW of batteries in 2026 app…"
+    },
+    {
+      "id": "a84afe4011cc",
+      "title": "Aypa Power receives County approval for 9.2GWh California BESS project",
+      "url": "https://www.energy-storage.news/aypa-power-receives-county-approval-for-9-2gwh-california-bess-project/",
+      "published": "2026-12-15T11:44:33+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Developer-operator Aypa Power has received approval for its 1,150MW/9,200MWh Euismod Energy Storage Project in Kern County, California, US."
+    },
+    {
+      "id": "cd09a4e485f1",
+      "title": "Stem Inc doubles down on software strategy despite going concern doubts",
+      "url": "https://www.energy-storage.news/stem-inc-doubles-down-on-software-strategy-despite-going-concern-doubts/",
+      "published": "2026-12-15T11:10:05+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Speaking with ESN Premium, Matt Tappin, president of Stem Inc.'s software division, outlined the company's strategy going forward, centred on its PowerTrack software."
+    },
+    {
+      "id": "94f0540ba315",
+      "title": "South Korea reviews electrical code changes for agrivoltaics, batteries",
+      "url": "https://www.pv-magazine.com/2026/12/15/south-korea-reviews-electrical-code-changes-for-agrivoltaics-batteries/",
+      "published": "2026-12-15T09:44:05+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The South Korean government says a standards committee is reviewing 71 changes to the country's electrical rules, including new safety requirements for agrivoltaics, battery rooms and wind turbines. The post South Korea reviews electrical code changes for agrivoltaics, batteries appeared first on pv…"
+    },
+    {
+      "id": "7b1b06b1d6db",
+      "title": "The investment case meets reality: Managing value in a maturing UK BESS market",
+      "url": "https://www.energy-storage.news/the-investment-case-meets-reality-managing-value-in-a-maturing-uk-bess-market/",
+      "published": "2026-12-15T09:10:04+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "As the UK BESS market matures, the gap between investment assumptions and market reality is putting pressure on returns and forcing investors to rethink how value is managed across an asset's lifecycle, writes Oscar Cole of management and advisory firm Neptune Infrastructure Associates."
+    },
     {
       "id": "d846adb82788",
       "title": "Energy Vault gets AEMO connection approval for 1GWh build-own-operate BESS project in NSW, Australia",
