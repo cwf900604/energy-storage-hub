@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-16T18:43:36.929528+00:00",
-  "count": 1902,
+  "updated": "2026-12-17T14:56:29.389419+00:00",
+  "count": 1913,
   "items": [
+    {
+      "id": "d34ddff5f126",
+      "title": "Dracula Technologies launches organic PV integration program for connected devices",
+      "url": "https://www.pv-magazine.com/2026/12/17/dracula-technologies-launches-organic-pv-integration-program-for-connected-devices/",
+      "published": "2026-12-17T14:10:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The French manufacturer is offering device makers light monitoring, energy consumption analysis and module sizing services, alongside power management design and prototyping. The initiative aims to simplify the development of battery-free connected products. The post Dracula Technologies launches or…"
+    },
+    {
+      "id": "ce7e2a0df212",
+      "title": "Statkraft, Verano advance Chile solar-plus-storage projects with 1GWh of BESS capacity",
+      "url": "https://www.energy-storage.news/statkraft-verano-advance-chile-solar-plus-storage-projects-1gwh-bess-capacity/",
+      "published": "2026-12-17T13:12:04+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Statkraft and Verano Energy announced advancements for two solar-plus-storage projects in Chile yesterday (16 December)."
+    },
+    {
+      "id": "c602af4f1974",
+      "title": "US energy storage sector has another record-breaking quarter, 10% annual growth forecast through 2031",
+      "url": "https://www.energy-storage.news/us-energy-storage-sector-has-another-record-breaking-quarter-10-annual-growth-forecast-through-2031/",
+      "published": "2026-12-17T13:04:25+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The US energy storage market deployed the most gigawatts in a quarter so far in Q3 2026 and Q4 looks set to break more records."
+    },
+    {
+      "id": "70c03bf67d4e",
+      "title": "What if we store water, cold and heat instead of electricity?",
+      "url": "https://www.pv-magazine.com/2026/12/17/what-if-we-store-water-cold-and-heat-instead-of-electricity/",
+      "published": "2026-12-17T12:43:10+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "As renewable energy penetration increases, industrial infrastructure may need to be designed around a new paradigm: shifting electricity consumption rather than storing electricity itself. From desalination plants to cold storage and industrial heat, demand-side flexibility could become a key driver…"
+    },
+    {
+      "id": "e513be9ce8f4",
+      "title": "Developer Arevon raises US$566 million for in-construction California BESS project",
+      "url": "https://www.energy-storage.news/developer-arevon-raises-us566-million-for-in-construction-california-bess-project/",
+      "published": "2026-12-17T12:42:29+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Renewables, energy storage and hybrid project developer Arevon has closed financing worth US$566 million for a 1GWh California battery storage project."
+    },
+    {
+      "id": "fe144d6b9180",
+      "title": "Irish solar capture rates plummet to record low of 81% in 2026",
+      "url": "https://www.pv-magazine.com/2026/12/17/irish-solar-capture-rates-plummet-to-record-low-of-81-in-2026/",
+      "published": "2026-12-17T12:01:19+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "New data shared with pv magazine by Kilowatt.ie shows Irish solar capture rates have trended downwards since 2024 which suggests that the solar cannibalization other more mature European markets are experiencing will become a problem. But is the Irish market sufficiently equipped? More storage and e…"
+    },
+    {
+      "id": "9d889998cb34",
+      "title": "‘A shock absorber’: XL Batteries makes the case for its long-duration organic flow batteries in data centre applications",
+      "url": "https://www.energy-storage.news/a-shock-absorber-xl-batteries-makes-the-case-for-its-long-duration-organic-flow-batteries-in-data-centre-applications/",
+      "published": "2026-12-17T10:05:39+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Energy-Storage.news speaks with Roger Lin of XL Batteries at RE+ 2026."
+    },
+    {
+      "id": "bb494dc04d14",
+      "title": "Chinese energy storage players Dyness, Hithium target market segments with C&I, LDES and PV-storage products",
+      "url": "https://www.energy-storage.news/chinese-energy-storage-players-dyness-hithium-target-market-segments-with-ci-ldes-and-pv-storage-products/",
+      "published": "2026-12-17T09:39:05+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Carrie Xiao reports on new developments at Dyness and Hithium as the Chinese energy storage companies target their technologies at an increasingly segmented market."
+    },
+    {
+      "id": "98b580aec029",
+      "title": "Regulator tightens Brazil distributed solar rules and battery exports",
+      "url": "https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/",
+      "published": "2026-12-17T08:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Brazil's electricity regulator has set a June 2027 deadline for regularizing unauthorized expansions of distributed generation systems, while restricting the export of grid-charged battery energy and introducing new grid transparency requirements. The post Regulator tightens Brazil distributed solar…"
+    },
+    {
+      "id": "773816dc2418",
+      "title": "Western Australia picks Preferred Proponent for 500MWh state-supported flow battery",
+      "url": "https://www.energy-storage.news/western-australia-picks-preferred-proponent-for-500mwh-state-supported-flow-battery/",
+      "published": "2026-12-17T05:34:26+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The government of Western Australia has selected its Preferred Proponent to develop, own and operate Australia’s largest planned flow battery energy storage project."
+    },
+    {
+      "id": "c3cac812b9b5",
+      "title": "Chery’s Trajectory now Beyond Cars Into AI, Robotics, Flying Taxis, Grid Storage",
+      "url": "https://cleantechnica.com/2026/12/16/chery-expands-beyond-cars-into-ai-robotics-flying-taxis-and-grid-storage/",
+      "published": "2026-12-17T03:12:06+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "CHERY is extending its technology development beyond passenger vehicles into robotics, autonomous driving, electric aviation and energy infrastructure, using its automotive engineering capabilities to support applications across multiple industries. At its Global Innovation Conference in Wuhu, China…"
+    },
     {
       "id": "2bb32e4db728",
       "title": "California to tax new solar and batteries",
