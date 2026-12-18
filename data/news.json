@@ -1,7 +1,97 @@
 {
-  "updated": "2026-12-17T14:56:29.389419+00:00",
-  "count": 1913,
+  "updated": "2026-12-18T14:46:50.987926+00:00",
+  "count": 1923,
   "items": [
+    {
+      "id": "0c445d909f8c",
+      "title": "Sodium-ion battery storage enters China’s data center market",
+      "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market/",
+      "published": "2026-12-18T13:22:54+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Benan Energy has deployed a 4.5 MW/9.44 MWh system combining electricity cost management with grid demand response. The post Sodium-ion battery storage enters China’s data center market appeared first on pv magazine Global."
+    },
+    {
+      "id": "4ac70113f9b8",
+      "title": "The Hydrogen Stream: Hydro X ships first commercial hydrogen storage units to Japan",
+      "url": "https://www.pv-magazine.com/2026/12/18/the-hydrogen-stream-hydro-x-ships-first-commercial-hydrogen-storage-units-to-japan/",
+      "published": "2026-12-18T12:51:18+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "In other news, researchers at Texas Tech University have highlighted uncertainties surrounding underground hydrogen storage well integrity, while the UK government has outlined a more targeted hydrogen support strategy and Thyssenkrupp Nucera has reported a sharp decline in annual revenue. The post …"
+    },
+    {
+      "id": "2758c516f593",
+      "title": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
+      "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
+      "published": "2026-12-18T12:36:36+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy 2026, with the company now among Europe’s leading owner-operators."
+    },
+    {
+      "id": "ec442630685c",
+      "title": "Gigawatt-hour-scale projects and growth outside of China defined 2026 in battery storage, Benchmark says",
+      "url": "https://www.energy-storage.news/gigawatt-hour-scale-projects-and-growth-outside-of-china-defined-2026-in-battery-storage-benchmark-says/",
+      "published": "2026-12-18T10:03:27+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "This year saw a wave of gigawatt-hour-scale battery storage projects built in ten different countries, with total storage deployments expected to rise 34% from 2025 figures."
+    },
+    {
+      "id": "03e00d163b28",
+      "title": "Japan funds perovskite control and battery inspection startup studies",
+      "url": "https://www.pv-magazine.com/2026/12/18/japan-funds-perovskite-control-and-battery-inspection-startup-studies/",
+      "published": "2026-12-18T10:01:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Japan's New Energy and Industrial Technology Development Organization (NEDO) says it has selected five startup and small-business projects for feasibility funding, including a perovskite module control system and X-ray CT inspection for stationary batteries. The post Japan funds perovskite control a…"
+    },
+    {
+      "id": "56f181dc3fd1",
+      "title": "EnBW, Luxcara and ju:niz, Tesvolt & Envision advance 3.5GWh of 4/5-hour German BESS ahead of 2027 FID deadline",
+      "url": "https://www.energy-storage.news/enbw-luxcara-juniz-tesvolt-envision-advance-3-5gw-4-5-hour-germany-bess-2027-fid-deadline/",
+      "published": "2026-12-18T09:54:17+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "A flurry of Germany project news: EnBW has taken FID on a 2.7GWh BESS, Luxcara is proceeding to construction on a 600MWh one, while ju:niz Energy, Tesvolt &#038; Envision have reached RTB on a 240MWh system."
+    },
+    {
+      "id": "27aaa3e002a3",
+      "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
+      "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage/",
+      "published": "2026-12-18T08:46:07+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The convergence of solar, storage and grid-supporting technologies is reshaping how clean electricity is generated, managed and delivered."
+    },
+    {
+      "id": "df239f8516be",
+      "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
+      "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
+      "published": "2026-12-18T08:32:32+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "SECI has invited bids to develop 1,200MW of solar integrated with 1,200MW/4,800MWh of battery storage at Pang in Leh district, Ladakh."
+    },
+    {
+      "id": "129c87867f1b",
+      "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
+      "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy/",
+      "published": "2026-12-18T00:07:20+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "AUSTIN, TX — Existing and expected utility-scale solar, wind, and battery storage projects will contribute over $32 billion in total tax revenue — and pay Texas landowners $43 billion — over the projects’ lifetimes, according to new data released by Advanced Power Alliance (APA), Conservative Texans…"
+    },
+    {
+      "id": "5c1c88e38106",
+      "title": "Flower, R.Power and ZE Energy secure offtake for 400MW+ of BESS in Germany, Poland and France",
+      "url": "https://www.energy-storage.news/flower-r-power-and-ze-energy-secure-offtake-for-400mw-of-bess-in-germany-poland-and-france/",
+      "published": "2026-12-17T15:47:40+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "BESS offtake deals have been announced between Flower and Uniper in Germany, ZE Energy and GazelEnergie in France, and R.Power and Statkraft in Poland, all-in-all covering over 400MW of capacity."
+    },
     {
       "id": "d34ddff5f126",
       "title": "Dracula Technologies launches organic PV integration program for connected devices",
