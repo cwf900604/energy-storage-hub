@@ -1,7 +1,124 @@
 {
-  "updated": "2026-12-21T17:41:10.637144+00:00",
-  "count": 1939,
+  "updated": "2026-12-22T15:38:43.803122+00:00",
+  "count": 1952,
   "items": [
+    {
+      "id": "5eb612830208",
+      "title": "Global database tracks nearly 5,000 battery storage projects",
+      "url": "https://www.pv-magazine.com/2026/12/22/global-database-tracks-nearly-5000-battery-storage-projects/",
+      "published": "2026-12-22T15:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Blackridge Research’s Battery Storage Projects platform tracks 4,927 grid-scale battery storage projects across 60 countries, covering technical specifications, investment, developers and project development status. The post Global database tracks nearly 5,000 battery storage projects appeared first…"
+    },
+    {
+      "id": "41ff27f6611d",
+      "title": "Global BESS deployments: down 5% in November, but up 41% year-to-date",
+      "url": "https://www.energy-storage.news/global-bess-deployments-down-5-in-november-but-up-41-year-to-date/",
+      "published": "2026-12-22T15:05:21+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Just over 19GWh of grid-scale BESS came online globally in November, 5% lower than the same period last year, but the figure for January-November is up 41%."
+    },
+    {
+      "id": "2fb77ebd1287",
+      "title": "A new day for the energy transition",
+      "url": "https://www.energy-storage.news/a-new-day-for-the-energy-transition/",
+      "published": "2026-12-22T14:53:49+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Chris Nelder takes stock of current trends in the wake of the US midterm elections and a wave of electrification through renewables taking hold across the globe."
+    },
+    {
+      "id": "8f0373d4665e",
+      "title": "Texas regulator clears cost recovery for six Xcel BESS project PPAs across three states",
+      "url": "https://www.energy-storage.news/texas-regulator-clears-cost-recovery-for-six-xcel-bess-project-ppas-across-three-states/",
+      "published": "2026-12-22T14:07:16+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The Public Utility Commission of Texas (PUCT) has decided to allow utility Xcel Energy to recover costs associated with six battery energy storage systems (BESS) in Texas, Oklahoma, and New Mexico."
+    },
+    {
+      "id": "95c94a635776",
+      "title": "Scottish government approves solar co-location in Fife, three standalone BESS",
+      "url": "https://www.pv-magazine.com/2026/12/22/scottish-government-approves-solar-co-location-in-fife-three-standalone-bess/",
+      "published": "2026-12-22T13:09:49+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Energy Consents Unit grants planning approval to Octopus-backed West Springfield Solar co-location project in Fife. Three utility-scale battery energy storage system (BESS) projects with around 1.6 GW combined power output also secure consent in December. The post Scottish government approves solar …"
+    },
+    {
+      "id": "ada6ddc9f40d",
+      "title": "Who pays to protect a battery project’s revenue start date?",
+      "url": "https://www.pv-magazine.com/2026/12/22/who-pays-to-protect-a-battery-projects-revenue-start-date/",
+      "published": "2026-12-22T12:16:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "A battery project can have a transformer quote and still miss its delivery window. InfraDBM CEO Catherine Federici argues that the cost of protecting that date belongs in the investment case. The post Who pays to protect a battery project&#8217;s revenue start date? appeared first on pv magazine Glo…"
+    },
+    {
+      "id": "19f0e63f897f",
+      "title": "Energy-Storage.news most-read news stories of 2026",
+      "url": "https://www.energy-storage.news/energy-storage-news-most-read-news-stories-of-2026/",
+      "published": "2026-12-22T11:57:28+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Time for our yearly look back at the most-read news articles published here at Energy-Storage.news, with a mix of familiar names and some surprise inclusions."
+    },
+    {
+      "id": "bc5e27cc2a8d",
+      "title": "Laos weighs 3.28 GW solar project with 6.56 GWh of storage",
+      "url": "https://www.pv-magazine.com/2026/12/22/laos-weighs-3-28-gw-solar-project-with-6-56-gwh-of-storage/",
+      "published": "2026-12-22T11:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "A Vietnamese hydropower developer has signed a feasibility study agreement for a $3 billion project in southern Laos that could supply power to Vietnam. The post Laos weighs 3.28 GW solar project with 6.56 GWh of storage appeared first on pv magazine Global."
+    },
+    {
+      "id": "26191bf120ff",
+      "title": "BESS is ‘a success story being failed by GB market design’",
+      "url": "https://www.energy-storage.news/bess-is-a-success-story-being-failed-by-gb-market-design/",
+      "published": "2026-12-22T10:48:45+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "The UK government is not adequately modernising the energy system and thus risks failing the ‘success story’ that BESS has been to-date."
+    },
+    {
+      "id": "109650e0e554",
+      "title": "Solar, storage could strengthen Western Balkans’ energy security amid supply pressures",
+      "url": "https://www.pv-magazine.com/2026/12/22/solar-storage-could-strengthen-western-balkans-energy-security-amid-supply-pressures/",
+      "published": "2026-12-22T09:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Solar and battery storage could offer a route to greater energy security as winter electricity supply pressures across the Western Balkans expose the region's reliance on ageing coal plants and weather-dependent hydropower. The post Solar, storage could strengthen Western Balkans&#8217; energy secur…"
+    },
+    {
+      "id": "7b8161fbe2fb",
+      "title": "The NIO All-New ET5T Unveiled, Starting at RMB 278,800 ($41,575)",
+      "url": "https://cleantechnica.com/2026/12/21/the-nio-all-new-et5t-unveiled-starting-at-rmb-278800-41575/",
+      "published": "2026-12-22T04:57:26+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "On December 19, at NIO Day 2026 in Wuhan, NIO officially launched the All-New ET5T, its smart electric tourer, and announced the pricing. The Long Range Version starts at RMB 278,800, or RMB 170,800 with the Battery as a Service (BaaS) plan. The Performance Signature Version starts at RMB 298,800, .…"
+    },
+    {
+      "id": "8fe68223b861",
+      "title": "CATL sues Pentagon over ‘Chinese military company’ designation",
+      "url": "https://www.energy-storage.news/catl-sues-pentagon-over-chinese-military-company-designation/",
+      "published": "2026-12-22T04:23:18+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Leading China-based battery manufacturer CATL has filed a lawsuit against the US Department of Defense (DoD)."
+    },
+    {
+      "id": "74c141e5b456",
+      "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+      "url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+      "published": "2026-12-21T20:31:34+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the w…"
+    },
     {
       "id": "06101ede2b6c",
       "title": "Bolivia establishes renewable energy and storage auctions",
