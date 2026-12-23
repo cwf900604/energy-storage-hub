@@ -1,7 +1,115 @@
 {
-  "updated": "2026-12-22T15:38:43.803122+00:00",
-  "count": 1952,
+  "updated": "2026-12-23T15:36:36.658657+00:00",
+  "count": 1964,
   "items": [
+    {
+      "id": "89d48f055556",
+      "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
+      "url": "https://www.pv-magazine.com/2026/12/23/germany-finalizes-grid-tariff-reform-keeps-battery-storage-deadline/",
+      "published": "2026-12-23T15:05:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Germany's Federal Network Agency (Bundesnetzagentur) has finalized new electricity network charging rules for 2029, retaining a Dec. 31, 2026, deadline for battery storage projects to reach a final investment decision to qualify for transitional protection. The post Germany finalizes grid tariff ref…"
+    },
+    {
+      "id": "9d928c95bffc",
+      "title": "Year in Review: IPP ContourGlobal on ‘solar after sunset’ and why Europe needs a better tolling and PPA culture",
+      "url": "https://www.energy-storage.news/year-in-review-ipp-contourglobal-on-solar-after-sunset-and-why-europe-needs-a-better-tolling-and-ppa-culture/",
+      "published": "2026-12-23T14:58:51+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Antonio Cammisecra, president and CEO of developer ContourGlobal, takes part in our annual Q&#038;A series."
+    },
+    {
+      "id": "a622b96bc1ab",
+      "title": "Year in Review: Flow battery tech startup CMBLU on why the market needs more than lithium-ion",
+      "url": "https://www.energy-storage.news/year-in-review-organic-flow-battery-tech-startup-cmblu-on-why-the-market-needs-more-than-lithium-ion/",
+      "published": "2026-12-23T13:38:05+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Year in Review series perspectives, from long-duration energy storage (LDES) to data centres, from Giovanni Damato, President of CMBLU Energy"
+    },
+    {
+      "id": "0009f9e59d3d",
+      "title": "NeoVolta signs 9GWh supply agreement with US SK On subsidiary",
+      "url": "https://www.energy-storage.news/neovolta-signs-9gwh-supply-agreement-with-us-sk-on-subsidiary/",
+      "published": "2026-12-23T13:19:16+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Battery energy storage system (BESS) manufacturer NeoVolta has signed a 9GWh supply agreement with a US subsidiary of South Korean company SK On."
+    },
+    {
+      "id": "2c1a681b1e32",
+      "title": "Best of ESN Premium in 2026",
+      "url": "https://www.energy-storage.news/best-of-esn-premium-in-2026/",
+      "published": "2026-12-23T13:06:17+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "2026 has seen huge policy upheaval, critical market development and potentially pivotal technology progress, and we’ve been there at every key juncture to bring you exclusive analysis and commentary as part of ESN Premium."
+    },
+    {
+      "id": "37680585d965",
+      "title": "Italy awards 12 GW of battery storage in record capacity auction",
+      "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries/",
+      "published": "2026-12-23T13:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Battery energy storage systems have captured roughly 70% of all newly contracted capacity in Italy's 2028 capacity market auction, though under the new rating rules and award prices, a four-hour battery in the north can earn almost five times as much per megawatt as one in the south. The post Italy …"
+    },
+    {
+      "id": "af9aa1c41aac",
+      "title": "A year in Energy-Storage.news exclusive Guest Blogs, Part One: January to June 2026",
+      "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-one-january-to-june-2026/",
+      "published": "2026-12-23T10:16:35+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "From ERCOT and CAISO optimisation analysis to contracting, procurement and much more, here are Energy-Storage.news' Guest Blogs of 2026, Part 1."
+    },
+    {
+      "id": "d7b025f269b2",
+      "title": "Hithium announces new BESS for LDES era: an analysis and comparison",
+      "url": "https://www.energy-storage.news/hithium-announces-new-bess-for-ldes-era-an-analysis-and-comparison/",
+      "published": "2026-12-23T10:08:44+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Hithium recently announced a BESS designed for long-duration energy storage (LDES) applications, but how does it work and how does it compare to other solutions out there?"
+    },
+    {
+      "id": "775d3672098d",
+      "title": "India’s standalone battery storage tenders risk a race to the bottom on tariffs, IEEFA says",
+      "url": "https://www.energy-storage.news/indias-standalone-battery-storage-tenders-risk-a-race-to-the-bottom-on-tariffs-ieefa-says/",
+      "published": "2026-12-23T09:27:41+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Price competition across many gigawatts of tenders has put many projects in India’s required and rapid buildout of battery storage resources at risk of becoming unviable."
+    },
+    {
+      "id": "d4b76346b4af",
+      "title": "Shell sells US solar developer stake to investment funds",
+      "url": "https://www.pv-magazine.com/2026/12/23/shell-sells-us-solar-developer-stake-to-investment-funds/",
+      "published": "2026-12-23T08:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Shell has agreed to exit a US solar and storage developer it first backed in 2018, selling its stake to funds managed by US investment firm Apollo for $1.46 billion. The post Shell sells US solar developer stake to investment funds appeared first on pv magazine Global."
+    },
+    {
+      "id": "4f2e7ba9d336",
+      "title": "PJM Energy Auction Caps at Record High Energy Prices",
+      "url": "https://cleantechnica.com/2026/12/22/pjm-energy-auction-caps-at-record-high-energy-prices/",
+      "published": "2026-12-22T22:43:59+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "Audubon, PA — Today, the country’s largest electrical grid held its capacity auction for the 2029/2030 year. The auction ran December 9th through 15th, closing at the pre-determined auction cap ($337.82/MW-day UCAP or unforced capacity), a function of the legacy price collar negotiated by PJM Govern…"
+    },
+    {
+      "id": "b2405f52c320",
+      "title": "Lightshift, Dominion Virginia ink 15-year contract for 29-MW battery system",
+      "url": "https://www.utilitydive.com/news/lightshift-dominion-virginia-ink-15-year-contract-for-29-mw-battery-system/886588/",
+      "published": "2026-12-22T16:48:45+00:00",
+      "source": "Utility Dive — Energy Storage",
+      "lang": "en",
+      "summary": "The southeastern Virginia project will help Dominion meet its goal of procuring 4.5 GW of battery storage by 2039."
+    },
     {
       "id": "5eb612830208",
       "title": "Global database tracks nearly 5,000 battery storage projects",
