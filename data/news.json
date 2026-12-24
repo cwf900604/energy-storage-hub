@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-23T15:36:36.658657+00:00",
-  "count": 1964,
+  "updated": "2026-12-24T15:30:25.012284+00:00",
+  "count": 1975,
   "items": [
+    {
+      "id": "8e1181b09963",
+      "title": "Avalon revives 130 MW green hydrogen project in Spain",
+      "url": "https://www.pv-magazine.com/2026/12/24/avalon-revives-130-mw-green-hydrogen-project-in-spain/",
+      "published": "2026-12-24T10:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Avalon has revised plans for its Jaulón project in Cádiz, Spain, retaining 130 MW of electrolyzer capacity while increasing nominal solar capacity to 167.7 MW and adding a 916.76 MWh battery energy storage system (BESS). The post Avalon revives 130 MW green hydrogen project in Spain appeared first o…"
+    },
+    {
+      "id": "8becedd48ccc",
+      "title": "Swatten unveils 120 kWh C&I battery storage system",
+      "url": "https://www.pv-magazine.com/2026/12/24/swatten-unveils-120-kwh-ci-battery-storage-system/",
+      "published": "2026-12-24T09:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Chinese manufacturer Swatten has introduced an air-cooled battery storage system in 100.45 kWh and 120.54 kWh variants, scalable up to 482 kWh. The post Swatten unveils 120 kWh C&amp;I battery storage system appeared first on pv magazine Global."
+    },
+    {
+      "id": "2ad2ea6a0204",
+      "title": "UK government approves 381 MW solar plant with storage in Lincolnshire",
+      "url": "https://www.pv-magazine.com/2026/12/24/uk-government-approves-381-mw-solar-plant-with-storage-in-lincolnshire/",
+      "published": "2026-12-24T08:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Recurrent Energy and Windel Energy secure development consent order for large co-located site. Approval brings total pipeline solar capacity of Nationally Significant Infrastructure Projects in Lincolnshire to more than 3.6 GW. The post UK government approves 381 MW solar plant with storage in Linco…"
+    },
+    {
+      "id": "8d935de4306b",
+      "title": "3D-printed lithium-ion battery anodes made from waste solar cells, household plastics",
+      "url": "https://www.pv-magazine.com/2026/12/24/3d-printed-lithium-ion-battery-anodes-made-from-waste-solar-cells-household-plastics/",
+      "published": "2026-12-24T08:28:53+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Canadian researchers have developed a circular manufacturing process combining recycled silicon with waste-derived carbon nanotubes. The resulting electrodes achieved a specific capacity of up to 1,044 mAh/g and retained 73% of their capacity after 120 cycles. The post 3D-printed lithium-ion battery…"
+    },
+    {
+      "id": "3cd288e043c8",
+      "title": "China retrofits coal plant with 480 MWh of molten salt storage",
+      "url": "https://www.pv-magazine.com/2026/12/24/china-retrofits-coal-plant-with-480-mwh-of-molten-salt-storage/",
+      "published": "2026-12-24T08:25:23+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The system enables a coal-fired unit to stop exporting electricity while maintaining heat supplies and remaining connected to the grid. The post China retrofits coal plant with 480 MWh of molten salt storage appeared first on pv magazine Global."
+    },
+    {
+      "id": "7275205faeae",
+      "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications/",
+      "published": "2026-12-24T08:19:12+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "SunWize Power &#38; Battery is bringing small-format and specialty solar module manufacturing back to the United States as tariff shifts across Asia and customer demand for remote monitoring reshape its business. The company plans to start a 2 MW to 4 MW domestic line, targeting initial product off …"
+    },
+    {
+      "id": "ceb160716429",
+      "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
+      "url": "https://www.pv-magazine.com/2026/12/24/livguard-launches-wall-mounted-lithium-inverter-battery/",
+      "published": "2026-12-24T08:16:34+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Livguard's latest addition to the Lithium X Series combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery. It features app-based monitoring and comes with a five-year warranty on backup performance. The post Livguard launches all-in-one wall-mounted energy storage system for homes a…"
+    },
+    {
+      "id": "2c6dcb04687e",
+      "title": "Year in Review: TWAICE on the BESS industry’s shifting approach to battery analytics",
+      "url": "https://www.energy-storage.news/year-in-review-twaice-on-the-bess-industrys-shifting-approach-to-battery-analytics/",
+      "published": "2026-12-24T07:09:39+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Stephan Rohr, Founder and Co-CEO of TWAICE, discusses how the industry's approach to battery analytics is changing, as part of our annual Year in Review series."
+    },
+    {
+      "id": "9c274c61b5c4",
+      "title": "A year in Energy-Storage.news exclusive Guest Blogs Part Two: July to December",
+      "url": "https://www.energy-storage.news/a-year-in-energy-storage-news-exclusive-guest-blogs-part-two-july-to-december/",
+      "published": "2026-12-24T06:58:15+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "It’s Part 2 in our full recap of Energy-Storage.news Guest Blogs, covering the second half of 2026."
+    },
+    {
+      "id": "bd118f6d1acd",
+      "title": "Hithium and Rept Battero sign BESS deals in Thailand and Japan",
+      "url": "https://www.energy-storage.news/hithium-and-rept-battero-sign-bess-deals-in-thailand-and-japan/",
+      "published": "2026-12-24T06:07:40+00:00",
+      "source": "Energy Storage News",
+      "lang": "en",
+      "summary": "Major Chinese energy storage players Hithium and Rept Battero have announced deals that advance their position in markets across Asia."
+    },
+    {
+      "id": "f953165d24b4",
+      "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
+      "url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
+      "published": "2026-12-23T15:39:46+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California&#8217;s 745 MW Home Battery Dispatch Shows VPPs Growing Up appeared first on CleanTechnica."
+    },
     {
       "id": "89d48f055556",
       "title": "Germany finalizes grid tariff reform, keeps battery storage deadline",
