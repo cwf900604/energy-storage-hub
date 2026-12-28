@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-27T15:10:05.161772+00:00",
-  "count": 1975,
+  "updated": "2026-12-28T18:44:49.497141+00:00",
+  "count": 1979,
   "items": [
+    {
+      "id": "3c545212260c",
+      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+      "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/",
+      "published": "2026-12-28T14:46:24+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "New England’s 19-day cold spell shows why grid reliability depends on energy inventories, replenishment and dependable reserves alongside fast flexibility. The post New England&#8217;s 19-Day Freeze Put Grid Flexibility to an Endurance Test appeared first on CleanTechnica."
+    },
+    {
+      "id": "88beff91cfdf",
+      "title": "Safety lapses cited in fatal collapse at 1.05 GW CAES project in China",
+      "url": "https://www.pv-magazine.com/2026/12/28/safety-lapses-cited-in-fatal-collapse-at-1-05-gw-caes-project-in-china/",
+      "published": "2026-12-28T13:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Inspectors flagged rockfalls and delays in reinforcing underground excavations weeks before four workers died at an energy storage project in northern China. The post Safety lapses cited in fatal collapse at 1.05 GW CAES project in China appeared first on pv magazine Global."
+    },
+    {
+      "id": "60d5dc459435",
+      "title": "Stacking incentives could cut industrial flywheel payback to three years",
+      "url": "https://www.pv-magazine.com/2026/12/28/stacking-incentives-could-cut-industrial-flywheel-payback-to-three-years/",
+      "published": "2026-12-28T08:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "US researchers have found that combining demand response, peak shaving and time-of-use arbitrage could significantly improve the economics of flywheel energy storage in industrial facilities. Their modeling showed positive net present values across all 15 facilities analyzed in scenarios without on-…"
+    },
+    {
+      "id": "4236c07257b8",
+      "title": "Sumitomo offers zero-upfront PV-storage PPA for Japanese homes",
+      "url": "https://www.pv-magazine.com/2026/12/28/sumitomo-offers-zero-upfront-pv-storage-ppa-for-japanese-homes-2/",
+      "published": "2026-12-28T07:24:48+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Sumitomo says its new SC Smart Energy unit will offer Japanese homebuilders a zero-upfront solar, battery, and home energy management bundle as a battery requirement for higher-tier new detached homes takes effect in April 2027. The post Sumitomo offers zero-upfront PV-storage PPA for Japanese homes…"
+    },
     {
       "id": "8e1181b09963",
       "title": "Avalon revives 130 MW green hydrogen project in Spain",
