@@ -1,7 +1,61 @@
 {
-  "updated": "2026-12-28T18:44:49.497141+00:00",
-  "count": 1979,
+  "updated": "2026-12-29T16:17:58.788177+00:00",
+  "count": 1985,
   "items": [
+    {
+      "id": "ede71edefff2",
+      "title": "1414 Degrees advances silicon anode material toward battery cell production",
+      "url": "https://www.pv-magazine.com/2026/12/29/1414-degrees-advances-silicon-anode-material-toward-battery-cell-production/",
+      "published": "2026-12-29T14:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Australian energy storage company 1414 Degrees is working with the Rochester Institute of Technology to produce prototype lithium-ion cells using its silicon nanoparticle anode material, with testing planned for space and drone applications. The post 1414 Degrees advances silicon anode material towa…"
+    },
+    {
+      "id": "1120a54c53e5",
+      "title": "US residential solar market faces another year of consolidation",
+      "url": "https://www.pv-magazine.com/2026/12/29/us-residential-solar-market-faces-another-year-of-consolidation/",
+      "published": "2026-12-29T14:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Industry experts expect battery-led sales, service revenue, virtual power plants and artificial intelligence to reshape the US residential solar market in 2027, while weak demand, installer failures and financing constraints continue to weigh on the sector. The post US residential solar market faces…"
+    },
+    {
+      "id": "337e8c3529d2",
+      "title": "Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile",
+      "url": "https://www.pv-magazine.com/2026/12/29/qualitas-energy-acquires-1-34-gwh-solar-plus-storage-project-in-chile/",
+      "published": "2026-12-29T12:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Qualitas Energy has acquired FRV's 168 MW solar and 336 MW/1,344 MWh battery energy storage project in northern Chile. The Tarapacá hybrid plant is under construction and scheduled to start operating in 2027. The post Qualitas Energy acquires 1.34 GWh solar-plus-storage project in Chile appeared fir…"
+    },
+    {
+      "id": "be42081db167",
+      "title": "Solar Yearbook 2026: UK solar breaks records as balcony PV opens new market",
+      "url": "https://www.pv-magazine.com/2026/12/29/solar-yearbook-2026-uk-solar-breaks-records-as-balcony-pv-opens-new-market/",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "UK solar broke new records in 2026 as government auctions secured 4.9 GW of capacity, rooftop installations surged and balcony PV became legal across Great Britain. The arrival of plug-in solar opened new opportunities for households, while large solar-plus-storage projects and growing battery adopt…"
+    },
+    {
+      "id": "f7a7e3a628e2",
+      "title": "Bangladesh launches EPC tender for 442 MW solar-plus-storage project",
+      "url": "https://www.pv-magazine.com/2026/12/29/bangladesh-launches-epc-tender-for-442-mw-solar-plus-storage-project/",
+      "published": "2026-12-29T08:29:35+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "The Bangladesh Power Development Board (BPDB) has launched a tender for the construction of the country’s largest solar power plant. The $200 million project will feature eight hours of battery storage, with bids due by Feb. 16, 2027. The post Bangladesh launches EPC tender for 442 MW solar-plus-sto…"
+    },
+    {
+      "id": "ac9af693574c",
+      "title": "Tech Development at Toyota: Batteries & Powertrains",
+      "url": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/",
+      "published": "2026-12-29T04:53:58+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries, hybrid electric vehicles (HEVs), and fue…"
+    },
     {
       "id": "3c545212260c",
       "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
