@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-29T16:17:58.788177+00:00",
-  "count": 1985,
+  "updated": "2026-12-30T16:07:53.085829+00:00",
+  "count": 1990,
   "items": [
+    {
+      "id": "ec98d2178284",
+      "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-sub-saharan-africas-pv-market-surges-with-off-grid-demand-driving-hidden-boom/",
+      "published": "2026-12-30T12:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Sub-Saharan Africa's solar market accelerated in 2026, driven by Zambia's rapid utility-scale expansion, South Africa's private power market and growing off-grid installations across Nigeria, Angola and other emerging markets. Battery storage, mini-grids and industrial electricity demand became cent…"
+    },
+    {
+      "id": "3344880591a4",
+      "title": "India’s commissioned grid-scale battery storage reaches 21 GWh",
+      "url": "https://www.pv-magazine.com/2026/12/30/indias-commissioned-grid-scale-battery-storage-reaches-21-gwh/",
+      "published": "2026-12-30T11:01:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "India commissioned 20.2 GWh of battery energy storage system (BESS) capacity in 2026, including 17.7 GWh from merchant-led projects, taking cumulative commissioned capacity to 21 GWh, according to the India Energy Storage Alliance (IESA). The post India&#8217;s commissioned grid-scale battery storag…"
+    },
+    {
+      "id": "f2e9f88c7054",
+      "title": "Solar Yearbook 2026: MENA’s solar megaprojects usher in the era of large-scale battery storage",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-menas-solar-megaprojects-usher-in-the-era-of-large-scale-battery-storage/",
+      "published": "2026-12-30T10:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "MENA's solar market advanced in 2026 as Saudi Arabia and the UAE expanded gigawatt-scale projects, Egypt pioneered bankable solar-plus-storage financing, and North African countries accelerated utility-scale development. Battery storage emerged as the defining trend, with major procurement programs …"
+    },
+    {
+      "id": "c5ad5ee3bd3f",
+      "title": "Solar Yearbook 2026: Southeast Asia accelerates PV expansion",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-yearbook-2026-southeast-asia-accelerates-pv-expansion/",
+      "published": "2026-12-30T08:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Southeast Asia's solar market gained momentum in 2026 as Indonesia launched a 100 GW initiative, the Philippines commissioned the first phase of a massive solar-storage project, and Malaysia expanded its renewable energy auction pipeline. Vietnam and Thailand advanced rooftop solar policies, Singapo…"
+    },
+    {
+      "id": "828cd2cb8fea",
+      "title": "Solar cooking beyond daylight with batteries, thermal storage",
+      "url": "https://www.pv-magazine.com/2026/12/30/solar-cooking-beyond-daylight-with-batteries-thermal-storage/",
+      "published": "2026-12-30T08:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Researchers in South Africa tested an indoor cooker that combines a 450 W solar module, two batteries and thermal storage. The hotplate cooked rice while heating a phase-change material, which then supplied enough heat to cook chicken after the hotplate was switched off. The post Solar cooking beyon…"
+    },
     {
       "id": "ede71edefff2",
       "title": "1414 Degrees advances silicon anode material toward battery cell production",
