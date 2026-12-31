@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-30T16:07:53.085829+00:00",
-  "count": 1990,
+  "updated": "2026-12-31T16:04:49.600404+00:00",
+  "count": 1994,
   "items": [
+    {
+      "id": "757427411cfd",
+      "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-italy-closes-in-on-7-gw-of-annual-solar-installations/",
+      "published": "2026-12-31T12:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Italy could install around 7 GW of solar capacity in 2026, surpassing last year's deployment as utility-scale and commercial projects drive growth and cumulative capacity approaches 50 GW. New incentives and expanding battery storage support the outlook, although weaker residential demand, permittin…"
+    },
+    {
+      "id": "0bdbe4fabf88",
+      "title": "Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal",
+      "url": "https://www.pv-magazine.com/2026/12/31/energy-shifts-2026-iron-air-storage-lands-a-1-gwh-european-deal/",
+      "published": "2026-12-31T11:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Iron-air batteries attracted commercial agreements covering tens of gigawatt-hours this year, but the multi-day technology still has little public operating data to show. The post Energy Shifts 2026: Iron-air storage lands a 1 GWh European deal appeared first on pv magazine Global."
+    },
+    {
+      "id": "334388b07a23",
+      "title": "Solar Yearbook 2026: Spain’s solar market hits a turning point",
+      "url": "https://www.pv-magazine.com/2026/12/31/solar-yearbook-2026-spains-solar-market-hits-a-turning-point/",
+      "published": "2026-12-31T08:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Spain’s solar market slowed sharply in 2026 as negative electricity prices, curtailment and falling PPA revenues undermined standalone projects, despite record photovoltaic generation. Battery storage emerged as a priority, supported by €818 million in funding and a new capacity market framework, al…"
+    },
+    {
+      "id": "9dd503bcc851",
+      "title": "India’s Solar Additions Rise 28% to Record as Adani Leads Battery Buildout",
+      "url": "https://cleantechnica.com/2026/12/30/indias-solar-additions-rise-28-to-record-as-adani-leads-battery-buildout/",
+      "published": "2026-12-31T02:55:40+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "AHMEDABAD, India — India added a record 44.7 gigawatts of solar capacity in the first 11 months of 2026, up 27.9% from a year earlier and more than the 37.9 GW installed in all of 2025. Adani Green Energy Limited, India&#8217;s largest pure-play renewable power producer, reached 20.76 GW of ... [con…"
+    },
     {
       "id": "ec98d2178284",
       "title": "Solar Yearbook 2026: Off-grid demand drives growth in Sub-Saharan Africa’s PV markets",
