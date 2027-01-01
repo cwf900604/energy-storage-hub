@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-31T16:04:49.600404+00:00",
-  "count": 1994,
+  "updated": "2027-01-01T16:27:56.189587+00:00",
+  "count": 1999,
   "items": [
+    {
+      "id": "62c1c5a8c7e7",
+      "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
+      "url": "https://www.pv-magazine.com/2027/01/01/energy-shifts-2026-larger-storage-cells-reach-volume-production-as-lithium-prices-swing/",
+      "published": "2027-01-01T13:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Storage cells rated 500Ah and above passed 10% of utility-scale shipments in the first half of 2026, but the system-level savings the larger format promises remain a forecast. The post Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing appeared first on pv magaz…"
+    },
+    {
+      "id": "4c2bda0e388a",
+      "title": "Solar Yearbook 2026: India’s PV market hits record installations as manufacturing expands",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-indias-pv-market-hits-record-installations-as-manufacturing-expands/",
+      "published": "2027-01-01T11:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "India’s solar market surged in 2026, with 35.2 GW installed in the first nine months, driven by utility-scale projects, rooftop PV and rapid domestic manufacturing expansion. However, grid bottlenecks, supply chain constraints and manufacturing overcapacity posed challenges, while energy storage gai…"
+    },
+    {
+      "id": "c5f419bc8934",
+      "title": "Solar Yearbook 2026: Mexico revives utility-scale PV development",
+      "url": "https://www.pv-magazine.com/2027/01/01/solar-yearbook-2026-mexico-revives-utility-scale-pv-development/",
+      "published": "2027-01-01T09:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Mexico’s utility-scale solar market regained momentum in 2026 as new public-private investment schemes unlocked gigawatts of renewable energy projects. Major financing deals, regulatory approvals and solar-plus-storage developments signaled renewed investor confidence after years of uncertainty. The…"
+    },
+    {
+      "id": "6576e3d2d176",
+      "title": "South Korean investors buy into Australian solar park with 220 MWh BESS",
+      "url": "https://www.pv-magazine.com/2027/01/01/south-korean-investors-buy-into-australian-solar-park-with-220-mwh-bess/",
+      "published": "2027-01-01T07:45:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "South Korean government institution KIND and power producer KOMIPO have become co-owners of Danish developer European Energy’s 130 MW Winton North solar park and 220 MWh battery in Australia. The post South Korean investors buy into Australian solar park with 220 MWh BESS appeared first on pv magazi…"
+    },
+    {
+      "id": "212192efbcc2",
+      "title": "Chile grid restrictions could increase renewable curtailment by 20%",
+      "url": "https://www.pv-magazine.com/2027/01/01/chile-grid-restrictions-could-increase-renewable-curtailment-by-20/",
+      "published": "2027-01-01T07:15:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "New operating measures due to take effect on Jan. 5 could have added 400 GWh to renewable energy curtailment in October and November 2026, while also restricting battery energy storage system (BESS) operations, according to Aurora Energy Research. The post Chile grid restrictions could increase rene…"
+    },
     {
       "id": "757427411cfd",
       "title": "Solar Yearbook 2026: Italy closes in on 7 GW of annual solar installations",
