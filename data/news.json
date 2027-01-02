@@ -1,7 +1,52 @@
 {
-  "updated": "2027-01-01T16:27:56.189587+00:00",
-  "count": 1999,
+  "updated": "2027-01-02T15:10:53.734419+00:00",
+  "count": 2004,
   "items": [
+    {
+      "id": "957d704831b9",
+      "title": "Solar Yearbook 2026: Germany’s solar growth stabilizes as battery storage gains momentum",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-germanys-solar-growth-stabilizes-as-battery-storage-gains-momentum/",
+      "published": "2027-01-02T15:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Germany’s solar market continued to grow at a modest pace in 2026, with installations forecast to reach 18.5 GW and photovoltaic electricity generation exceeding 100 TWh for the first time. Utility-scale projects remained competitive and battery storage gained momentum, while rooftop demand softened…"
+    },
+    {
+      "id": "3f39bac63563",
+      "title": "Solar Yearbook 2026: Australia’s solar investment hits record highs",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-australias-solar-investment-hits-record-highs-as-battery-storage-accelerates/",
+      "published": "2027-01-02T10:30:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Australia’s solar market gained momentum in 2026, with record utility-scale investment decisions and 3.47 GW of rooftop PV installed through November, supported by government-backed renewable energy tenders. Battery storage and hybrid solar projects expanded rapidly, although transmission constraint…"
+    },
+    {
+      "id": "f895033ad382",
+      "title": "Solar Yearbook 2026: Brazil’s utility-scale PV market slows, energy storage gains momentum",
+      "url": "https://www.pv-magazine.com/2027/01/02/solar-yearbook-2026-brazils-utility-scale-pv-market-slows-as-energy-storage-gains-momentum/",
+      "published": "2027-01-02T09:00:00+00:00",
+      "source": "PV Magazine",
+      "lang": "en",
+      "summary": "Brazil’s utility-scale solar market slowed in 2026 as widespread curtailment, grid constraints and high financing costs discouraged new investment. Meanwhile, energy storage gained momentum, with the country’s first battery auctions securing 3 GW of capacity and opening new opportunities for renewab…"
+    },
+    {
+      "id": "a9900521fdd5",
+      "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+      "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+      "published": "2027-01-02T02:58:26+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new \"Scion by Toyota\" innovation-centered brand. The post Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars appeared first on CleanTech…"
+    },
+    {
+      "id": "79f29b04b9c9",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+      "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+      "published": "2027-01-01T21:30:18+00:00",
+      "source": "CleanTechnica",
+      "lang": "en",
+      "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&#38;P Global Energy, Kehua Tech ranks No. 1 in global PCS (&#62;750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed…"
+    },
     {
       "id": "62c1c5a8c7e7",
       "title": "Energy Shifts 2026: Larger storage cells reach volume production as lithium prices swing",
